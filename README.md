@@ -1,8 +1,8 @@
 # 机场推荐 2026｜机场排行榜｜便宜机场｜稳定机场｜专线机场推荐
 
-> 2026 年 11 月更新 · 收录 86 家机场的价格、线路与风险等级 · 数据和完整对比见 **[选机场笔记（2027tizi.top）](https://2027tizi.top/)**
+> 2026 年 11 月更新 · 收录 86 家机场的价格、线路与风险等级 · 数据和完整对比见 **[2027梯子（2027tizi.top）](https://2027tizi.top/)**
 
-这是 [选机场笔记](https://2027tizi.top/) 的精简版机场推荐清单。每个数字都来自网站同一份资料：品牌方资料、官网公开页面或第三方测评站（网站上逐条标注来源）。
+这是 [2027梯子](https://2027tizi.top/) 的精简版机场推荐清单。每个数字都来自网站同一份资料：品牌方资料、官网公开页面或第三方测评站（网站上逐条标注来源）。
 **本清单不做测速排名**：速度和晚高峰表现要靠你自己在常用时段测，单次截图说明不了长期稳定。
 
 - 🧭 第一次买：先看 [机场推荐总览](https://2027tizi.top/) 和 [新手怎么选](https://2027tizi.top/airport/newbie/)
@@ -28,8 +28,8 @@
 | 主推 | 机场 | 入门价 | 线路（资料） | 开业 | 优惠码 | 风险等级 |
 |---|---|---|---|---|---|---|
 | 1 | [星岛梦](https://2027tizi.top/review/xingdaomeng/) | 约 8 元/月 · 60GB | 企业级内网专线 | 2020 年 | nmw888 | 低 |
-| 2 | [光速云](https://2027tizi.top/review/guangsuyun/) | 17 元/月 · 110GB | IEPL 专线、企业级内网专线 | 2020 年 | — | 低 |
-| 3 | [SOGO 云](https://2027tizi.top/review/sogo/) | 25 元/月 · 150GB | IEPL 专线 | 2026 年 | — | 中 |
+| 2 | [光速云](https://2027tizi.top/review/guangsuyun/) | 约 7.5 元/月 · 59GB | IEPL 专线、企业级内网专线 | 2020 年 | AMM | 低 |
+| 3 | [SOGO 云](https://2027tizi.top/review/sogo/) | 25 元/月 · 150GB | IEPL 专线 | 2026 年 | sss777 | 中 |
 | 4 | [微风网络](https://2027tizi.top/review/weifeng/) | 约 7 元/月 · 50GB | IEPL 专线、小流量套餐 | 2023 年 | flat888 | 低 |
 
 主推是推广合作位，顺序由合作关系与编辑判断决定，**不是测速排名**。每家的全部套餐、优缺点和测速截图见网站评测页。第一次买任何一家，都先买月付或最短周期。
@@ -42,10 +42,10 @@
 |---|---|---|---|---|---|---|
 | 1 | [微风网络](https://2027tizi.top/review/weifeng/) | 约 7 元/月 · 50GB | ✔ | ✔ | IEPL 专线 | 低 |
 | 2 | [飞猫云](https://2027tizi.top/brands/feimaoyun/) | 约 7 元/月 · 50GB | ✔ | ✔ | IEPL 专线 | 低 |
-| 3 | [星岛梦](https://2027tizi.top/review/xingdaomeng/) | 约 8 元/月 · 60GB | ✔ | ✔ | 专线 | 低 |
-| 4 | [一枝红杏（Yizhihongxing）](https://2027tizi.top/brands/yizhihongxing/) | 约 8.2 元/月（年付折算） · 100GB | 待核实 | — | 专线 + CN2 + 中转 + BGP + 直连 | 低 |
-| 5 | [宇宙云](https://2027tizi.top/brands/yuzhouyun/) | 14.9 元/月 · 100GB | ✔ | — | IEPL 专线 | 低 |
-| 6 | [光速云](https://2027tizi.top/review/guangsuyun/) | 17 元/月 · 110GB | ✔ | ✔ | IEPL 专线 | 低 |
+| 3 | [光速云](https://2027tizi.top/review/guangsuyun/) | 约 7.5 元/月 · 59GB | ✔ | ✔ | IEPL 专线 | 低 |
+| 4 | [星岛梦](https://2027tizi.top/review/xingdaomeng/) | 约 8 元/月 · 60GB | ✔ | ✔ | 专线 | 低 |
+| 5 | [一枝红杏（Yizhihongxing）](https://2027tizi.top/brands/yizhihongxing/) | 约 8.2 元/月（年付折算） · 100GB | 待核实 | — | 专线 + CN2 + 中转 + BGP + 直连 | 低 |
+| 6 | [宇宙云](https://2027tizi.top/brands/yuzhouyun/) | 14.9 元/月 · 100GB | ✔ | — | IEPL 专线 | 低 |
 | 7 | [U1S1](https://2027tizi.top/brands/u1s1/) | 20 元/月 · 120GB | ✔ | — | IEPL 专线 | 低 |
 | 8 | [二猫云](https://2027tizi.top/brands/ermaoyun/) | 20 元/月 · 130GB | ✔ | — | IEPL 专线 | 低 |
 | 9 | [Bitz Net](https://2027tizi.top/brands/bitznet/) | 22.99 元/月 · 80GB | 待核实 | — | IEPL / IPLC 专线 | 低 |
@@ -193,7 +193,7 @@
 ## 常见问题
 
 **2026 年机场推荐哪家？**
-看你最在意什么：只看单价，前三是 养鸡场、GLaDOS、夜煞云；看资料透明度加单价，前三是 一枝红杏、星岛梦、微风网络；站长主推是 星岛梦、光速云、SOGO 云、微风网络（推广合作）。
+看你最在意什么：只看单价，前三是 养鸡场、GLaDOS、夜煞云；看资料透明度加单价，前三是 一枝红杏、光速云、星岛梦；站长主推是 星岛梦、光速云、SOGO 云、微风网络（推广合作）。
 
 **机场和 VPN 有什么区别？**
 机场只提供订阅（一组节点），需要自己选客户端；VPN 通常是软件和服务一体。详见 [机场是什么](https://2027tizi.top/knowledge/what-is-airport/)。
@@ -213,4 +213,4 @@
 
 ---
 
-**完整资料**：[选机场笔记](https://2027tizi.top/) · [机场排行榜](https://2027tizi.top/ranking/) · [便宜机场](https://2027tizi.top/airport/cheap/) · [稳定机场](https://2027tizi.top/airport/stable/) · [专线机场](https://2027tizi.top/airport/dedicated-line/) · [梯子推荐](https://2027tizi.top/ladder/) · [品牌库](https://2027tizi.top/brands/)
+**完整资料**：[2027梯子](https://2027tizi.top/) · [机场排行榜](https://2027tizi.top/ranking/) · [便宜机场](https://2027tizi.top/airport/cheap/) · [稳定机场](https://2027tizi.top/airport/stable/) · [专线机场](https://2027tizi.top/airport/dedicated-line/) · [梯子推荐](https://2027tizi.top/ladder/) · [品牌库](https://2027tizi.top/brands/)
